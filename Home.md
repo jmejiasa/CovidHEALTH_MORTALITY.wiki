@@ -9,6 +9,8 @@ The extraction process, obtains data by consumption from OECD's website https://
 Using data rights: covered by terms described inside https://www.oecd.org/termsandconditions/ page.
 
 
+***
+
 
 **es**
 Este sitio web de proyecto es una práctica académica, para la extracción de datos web.
