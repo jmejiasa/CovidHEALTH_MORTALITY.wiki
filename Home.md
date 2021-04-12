@@ -28,20 +28,27 @@ This activity was individually performed by José A. Mejía Sánchez.
 The first column shows the week number, remaining columns shows information of affected countries, the information in those columns is the specific numeric mortality data.
 
  
-
-
-
-**es**
-Este sitio web de proyecto es una práctica académica, para la extracción de datos web.
+## SPANISH
+Este sitio web de proyecto es una práctica académica, con propositos de extracción de datos web.
 
 El proceso de extracción utiliza tecnologías de Python.
 
-El proceso de extracción, obtiene datos mediante consumo del sitio web de la OCDE https://stats.oecd.org/
+El proceso de extracción, obtiene datos mediante consumo del sitio web de la OCDE https://stats.oecd.org/, relacionado con estadisticas de mortalidad semanal por país, originada en la pandemia global por coronavirus COVID19.
 
 Uso de derechos de datos: cubiertos por los términos descritos en la página https://www.oecd.org/termsandconditions/.
-Publicado bajo CC0: Licencia de dominio público, relacionada con información de salud pública
 
-Visualización de la estructura de datos, implementada como tabla (fila vs columna):
+### Miembros del equipo
+Esta actividad fue desarrollada individualmente por José A. Mejía Sánchez
+
+### Código Fuente
+<ol>
+  <li>ResultOECD.csv: Dataset resultado de la extracción de data</li>
+  <li>jmejiasa_INS_PRA1.py: script python para la extracción de data</li>
+</ol>
+
+### Publicado bajo CC0: Licencia de dominio público, relacionada con información de salud pública
+
+### Visualización de la estructura de datos, implementada como tabla (fila vs columna):
 ![dataset structure](https://github.com/jmejiasa/CovidHEALTH_MORTALITY/blob/main/imgOECDdata.png)
 
-En la primera columna se aprecia la semana, correspondiendo las demás columnas a la información de los países afectados, la información en las filas son los datos específicos de mortalidad.
+En la primera columna se describe número de semana, correspondiendo las demás columnas a la información de los países afectados, la información en las filas son los datos numéricos específicos de mortalidad.
