@@ -8,6 +8,7 @@ The extraction process, obtains data by consumption from OECD's website https://
 
 Using data rights: covered by terms described inside https://www.oecd.org/termsandconditions/ page.
 
+Viewing data structure, implemented as table (row vs column):
 
 ***
 
@@ -20,3 +21,5 @@ El proceso de extracción utiliza tecnologías de Python.
 El proceso de extracción, obtiene datos mediante consumo del sitio web de la OCDE https://stats.oecd.org/
 
 Uso de derechos de datos: cubiertos por los términos descritos en la página https://www.oecd.org/termsandconditions/.
+
+
